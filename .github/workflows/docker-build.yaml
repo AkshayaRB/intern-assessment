@@ -35,10 +35,10 @@ jobs:
           context: .
           push: ${{ github.event_name == 'push' }}
           tags: |
-            ${{ vars.DOCKERHUB_USERNAME }}/intern-demo:latest
-            ${{ vars.DOCKERHUB_USERNAME }}/intern-demo:sha-${{ github.sha }}
+            ${{ vars.DOCKERHUB_USERNAME }}/intern-assessment:latest
+            ${{ vars.DOCKERHUB_USERNAME }}/intern-assessment:sha-${{ github.sha }}
 
       - name: Show the image tag for Kubernetes
         if: github.event_name == 'push'
-        run: echo "${{ vars.DOCKERHUB_USERNAME }}/intern-demo:sha-${GITHUB_SHA}"
+        run: echo "${{ vars.DOCKERHUB_USERNAME }}/intern-assessment:sha-${GITHUB_SHA}"
 
