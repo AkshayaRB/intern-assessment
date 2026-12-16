@@ -3,10 +3,10 @@ name: Build and push Docker image
 on:
   push:
     branches:
-      - main
+      - assessment-akshaya
   pull_request:
     branches:
-      - main
+      - assessment-akshaya
 
 permissions:
   contents: read
