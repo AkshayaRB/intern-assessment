@@ -68,3 +68,6 @@ cat -n devops.txt   # Linux is an operating system
  sed '4d' devops.txt                 # delete the 4th line from the output
 
  #with -i it changes the original file  without -i in the command it only modify the output displayed
+
+
+Reference - https://www.gnu.org/software/sed/manual/sed.html#sed-script-overview
