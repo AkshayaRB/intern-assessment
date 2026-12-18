@@ -69,5 +69,43 @@ cat -n devops.txt   # Linux is an operating system
 
  #with -i it changes the original file  without -i in the command it only modify the output displayed
 
+--------------
+awk
+--------------
 
-Reference - https://www.gnu.org/software/sed/manual/sed.html#sed-script-overview
+awk reads a file line by line. It checks each line for a specific word or pattern. If a line matches the pattern, it performs the action we specify, such as printing, searching or replacing text. It continues until all lines in the file are processed.
+
+-----------------
+commands used
+-------------------
+awk --version
+cat sample.txt
+awk '{print $1}' sample.txt            # prints only the first field
+awk '/Welcome/ {print}' sample.txt     # searches for lines containing welcome and displays only the matching line
+awk '{gsub(/give/, "learning"); print}' sample.txt   # Replaces every occurrence of give with learning in each line, gsub() performs global substitute
+
+
+-----------
+perl
+------------
+Perl is mainly used for text processing, searching, pattern matching and replacing text in files. It reads text line by line and performs operations such as finding words, replacing words, extracting information and modifying text automatically without manually opening and editing files
+
+#perl referred on ai
+-----------------
+commands used
+---------------
+perl --version
+perl -ne 'print' sample.txt   # Reads the file line by line and prints every line.
+                              # -n processes the file one line at a time
+                              # -e executes the Perl code provided in quotes.
+
+perl -ne 'print if /welcome/i' sample.txt   # Searches for lines containing the word welcome
+perl -pe 's/give/learning/g' sample.txt     # Replaces the word give with learning in every line
+
+
+
+
+
+References
+https://www.gnu.org/software/sed/manual/sed.html#sed-script-overview
+https://www.gnu.org/software/gawk/manual/gawk.html#toc-Getting-Started-with-awk
